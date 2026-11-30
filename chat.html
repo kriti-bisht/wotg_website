@@ -48,7 +48,7 @@ header.topbar { background:var(--night); }
 .logo { font-size:1.5rem; }
 .logo .w { font-weight:700; color:var(--white); }
 .logo .mid { font-weight:400; color:var(--white); }
-.logo .go { font-weight:700; color:var(--green); }
+.logo .go { font-weight:700; color:var(--green); } .tm { font-size:0.45em; font-weight:400; vertical-align:super; line-height:0; margin-left:0.1em; }
 .logo-sanskrit { font-size:0.62rem; font-weight:300; letter-spacing:0.16em; color:var(--white); opacity:0.75; padding-left:0.1rem; margin-top:-0.15rem; }
 
 .greeting { margin-left:2rem; }
@@ -1588,39 +1588,10 @@ body.chat-page-locked { position:fixed; left:0; right:0; width:100%; overflow:hi
         <div class="nav-submenu-loading">Loading…</div>
       </div>
     </div>
-    <div class="nav-section" id="analyzeNeedsSection">
-      <button class="nav-toggle" onclick="toggleAccordion(this)">
-        <svg class="item-icon" viewBox="0 0 24 24" fill="none" stroke="#3ab54a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><rect x="5" y="13" width="3" height="7"/><rect x="10.5" y="9" width="3" height="11"/><rect x="16" y="5" width="3" height="15"/><path d="m14.5 3.5 4-1.5 1.5 4"/></svg>
-        <span class="label">Analyze my Learning Needs <span class="coming-soon-tag">Coming soon</span></span>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        <span class="nav-toggle-tooltip">A breakdown of the skill gaps most relevant to you right now.</span>
-      </button>
-      <div class="nav-submenu">
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Social Presence</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Result Orientation</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Self Cultivation</a>
-      </div>
-    </div>
 
-    <div class="nav-section" id="focusHubSection">
-      <button class="nav-toggle" onclick="toggleAccordion(this)">
-        <svg class="item-icon" viewBox="0 0 24 24" fill="none" stroke="#3ab54a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.2"/><circle cx="12" cy="12" r="0.6" fill="#3ab54a"/></svg>
-        <span class="label">Focus Hub <span class="coming-soon-tag">Coming soon</span></span>
-        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        <span class="nav-toggle-tooltip">Your current active goals, curated for focused practice.</span>
-      </button>
-      <div class="nav-submenu">
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Receiving Feedback</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Goal Setting</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Analyzing Progress</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Being Timely</a>
-        <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg> Taking Initiative</a>
-      </div>
-    </div>
   </div>
   <div class="side-panel-footer">
-    <div class="brand">Wisdom on the GO! @2026</div>
-    <div>Beta version 0.1</div>
+    <div class="brand">Wisdom on the GO!<sup class="tm">™</sup><br>&copy; 2026 Korporate Wisdom Limited, Canada</div>
   </div>
 </nav>
 
@@ -1631,7 +1602,7 @@ body.chat-page-locked { position:fixed; left:0; right:0; width:100%; overflow:hi
         <span></span><span></span><span></span>
       </button>
       <a class="logo-block" href="chat.html">
-        <span class="logo"><span class="w">W</span><span class="mid">isdom on the </span><span class="go">GO!</span></span>
+        <span class="logo"><span class="w">W</span><span class="mid">isdom on the </span><span class="go">GO!<sup class="tm">™</sup></span></span>
         <span class="logo-sanskrit">Tat Tvam Asi</span>
       </a>
       <div class="greeting" id="greeting">
@@ -1656,18 +1627,6 @@ body.chat-page-locked { position:fixed; left:0; right:0; width:100%; overflow:hi
                  loadMyNotes() below. No fake/placeholder rows. -->
             <div id="notesRows"><div class="notif-empty">Loading…</div></div>
           </div>
-        </div>
-        <div class="icon-item" id="assessHistoryItem">
-          <a class="icon-btn" href="#" onclick="comingSoon(event)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3"/><path d="M8.5 12.5 10.5 14.5 15.5 9.5"/></svg>
-          </a>
-          <span class="icon-tooltip">Assessment History · Coming soon</span>
-        </div>
-        <div class="icon-item" id="learningProgressItem">
-          <a class="icon-btn" href="#" onclick="comingSoon(event)">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12.5" y="8" width="3" height="10"/><rect x="18" y="5" width="3" height="13"/></svg>
-          </a>
-          <span class="icon-tooltip">My Learning Progress · Coming soon</span>
         </div>
         <div class="icon-item" id="notifItem">
           <a class="icon-btn" id="bellBtn" href="#" onclick="toggleNotifications(event)">
