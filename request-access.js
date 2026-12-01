@@ -87,6 +87,9 @@
     a.addEventListener('click', function (e) { e.preventDefault(); var nav = document.getElementById('nav'); if (nav) nav.classList.remove('open'); open(a); });
   });
 
+  /* A link ending in ?demo=1 (LinkedIn posts, marketing emails) opens the Request a demo form as soon as the page has loaded. */
+  if (/[?&]demo=1(&|#|$)/.test(location.search + location.hash)) open();
+
   function flag(el, bad) { var f = el.closest('.f'); if (f) f.classList.toggle('bad', bad); return bad; }
   form.addEventListener('submit', function (e) {
     e.preventDefault(); msg.style.display = 'none';
