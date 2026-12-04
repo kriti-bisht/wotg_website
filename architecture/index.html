@@ -52,6 +52,8 @@ nav .wrap { max-width:1500px; width:100%; padding:0 32px; display:flex; align-it
 .logo-block { display:flex; flex-direction:column; flex-shrink:0; text-decoration:none; }
 .logo { font-size:1.5rem; line-height:1.15; }
 .logo .w { font-weight:700; color:#fff; } .logo .mid { font-weight:400; color:#fff; } .logo .go { font-weight:700; color:var(--green); } .tm { font-size:0.45em; font-weight:400; vertical-align:super; line-height:0; margin-left:0.1em; }
+.cr { font-size:1em; font-weight:700; margin-left:.1em; vertical-align:.4em; line-height:0; font-style:normal; }
+.eyebrow .cr { font-size:1.05em; vertical-align:.08em; }
 .logo-sanskrit { font-size:.62rem; font-weight:300; letter-spacing:.16em; color:#fff; opacity:.75; padding-left:.1rem; margin-top:-.15rem; }
 .menu { display:flex; gap:30px; list-style:none; margin:0 auto; }
 .menu a { font-size:.84rem; font-weight:500; color:rgba(255,255,255,.82); transition:color .2s; white-space:nowrap; } .menu a:hover, .menu a.on { color:#fff; }
@@ -767,6 +769,7 @@ p.xl a:hover, a.xi:hover { text-decoration:underline; text-underline-offset:4px;
 /* phone menu: keep logo, Log in and menu button inside a 360-390px screen (SEO/mobile-friendliness) */
 @media (max-width:520px){ nav .wrap { gap:10px; padding:0 14px; } .logo { font-size:1.2rem; } .logo-sanskrit { font-size:.56rem; } nav .pill.ow { padding:.45rem .85rem; font-size:.76rem; } .nr { gap:6px; } }
 @media (max-width:370px){ .logo { font-size:1.08rem; } nav .pill.ow { padding:.4rem .7rem; } }
+sup.tm.tmb, .callout p.cl sup.tm.tmb { font-size:.8em; font-weight:600; margin-left:.08em; }
 </style>
 </head>
 <body>
@@ -794,7 +797,7 @@ p.xl a:hover, a.xi:hover { text-decoration:underline; text-underline-offset:4px;
     <div class="hcopy">
       <span class="eyebrow hero-in" style="--d:.05s">Our Proprietary Architecture</span>
       <h1 class="hero-in" style="--d:.1s;margin-top:14px">The world&rsquo;s first <mark>closed&#8209;loop architecture</mark> for human skills development.</h1>
-      <p class="hsub hero-in" style="--d:.3s">WOTG connects business priorities, real workplace situations, targeted development, application, organizational intelligence and business outcomes in one continuous system.</p>
+      <p class="hsub hero-in" style="--d:.3s">WOTG<sup class="tm tmb">™</sup> connects business priorities, real workplace situations, targeted development, application, organizational intelligence and business outcomes in one continuous system.</p>
       <div class="cta hero-in" style="--d:.45s"><a class="pill fill lg" href="mailto:inquiry@korporatewisdom.com?subject=WOTG%20Demo%20Request">Request a demo</a></div>
       <p class="already hero-in" style="--d:.6s">Already have an account? <a href="/login">Log in</a></p>
     </div>
@@ -823,7 +826,7 @@ p.xl a:hover, a.xi:hover { text-decoration:underline; text-underline-offset:4px;
 <section class="apanel" id="arch">
   <div class="hero-media" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
   <div class="ai">
-    <div class="ah rv"><span class="eyebrow">Our proprietary Capability-Reflector-Driver<sup class="tm">™</sup> Architecture underneath it</span>
+    <div class="ah rv"><span class="eyebrow">Our proprietary Capability-Reflector-Driver<span class="cr" title="Registered copyright" aria-label="copyright">©</span> Architecture underneath it</span>
       <h2>Three things most models collapse into one.<br><mark>WOTG keeps them apart.</mark></h2>
       <p>At the heart of WOTG is a proprietary architecture that separates what human beings need to be able to do, how that becomes visible, and why it does or does not show up.</p></div>
     <div class="tiers" id="tiers">
